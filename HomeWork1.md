@@ -14,6 +14,7 @@ CHIP Not {
     Nand(a=in, b=in, out=out);
 }
 ~~~
+![](https://github.com/Selesfia/co110a/blob/master/Images/NOTGate.jpg)
 
 # AND Gate
 ~~~
@@ -33,6 +34,7 @@ CHIP And {
     Not(in=ab, out=out);
 }
 ~~~
+![](https://github.com/Selesfia/co110a/blob/master/Images/ANDGate.png)
 
 # OR Gate
 ~~~
@@ -48,11 +50,12 @@ CHIP Or {
 
     PARTS:
     // Put your code here:
-    Not(in=a, out=nanda);
-    Not(in=b, out=nandb);
-    Nand(a=nanda, b=nandb, out=out);
+    Nand(a=a, b=a, out=c);
+    Nand(a=b, b=b, out=d);
+    Nand(a=c, b=d, out=out);
 }
 ~~~
+![](https://github.com/Selesfia/co110a/blob/master/Images/ORGate.png)
 
 # XOR Gate
 ~~~
@@ -74,6 +77,7 @@ CHIP Xor {
     Nand(a=d,b=e,out=out);
 }
 ~~~
+![](https://github.com/Selesfia/co110a/blob/master/Images/XORGate.png)
 
 # Mux Gate
 ~~~
@@ -103,6 +107,7 @@ CHIP Mux {
     Nand(a=c,b=d,out=out);
 }
 ~~~
+![](https://github.com/Selesfia/co110a/blob/master/Images/MUXGate.png)
 
 # DMux Gate
 ~~~
@@ -128,3 +133,4 @@ CHIP DMux {
     Nand(a=e, b=e, out=b);
 }
 ~~~
+![](https://github.com/Selesfia/co110a/blob/master/Images/DMuxGate.png)
