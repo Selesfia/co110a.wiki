@@ -34,7 +34,7 @@ CHIP And {
 }
 ~~~
 
-OR Gate
+# OR Gate
 ~~~
 /**
  * Or gate:
@@ -54,7 +54,7 @@ CHIP Or {
 }
 ~~~
 
-#XOR Gate
+# XOR Gate
 ~~~
 /**
  * Exclusive-or gate:
@@ -75,7 +75,7 @@ CHIP Xor {
 }
 ~~~
 
-#Mux Gate
+# Mux Gate
 ~~~
 /** 
  * Multiplexor:
@@ -104,7 +104,7 @@ CHIP Mux {
 }
 ~~~
 
-#DMux Gate
+# DMux Gate
 ~~~
 /**
  * Demultiplexor:
