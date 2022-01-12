@@ -85,6 +85,7 @@ CHIP RAM16K {
     Mux4Way16(a=outA, b=outB, c=outC, d=outD, sel=address[0..1], out=out);
 }
 ~~~
+![](https://github.com/Selesfia/co110a/blob/master/Images/RAM16K.png)
 
 # PC
 ~~~
@@ -104,6 +105,6 @@ CHIP PC {
     Register(in=regout,load=true,out=loop,out=out);
 }
 ~~~
-![](https://github.com/Selesfia/co110a/blob/master/Images/RAM16K.png)
+![](https://github.com/Selesfia/co110a/blob/master/Images/PC.png)
 
 Image Reference: https://nand2tetris-hdl.github.io/#ram64
