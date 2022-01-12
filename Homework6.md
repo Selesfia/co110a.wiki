@@ -20,6 +20,7 @@ CHIP RAM64 {
     Mux8Way16(a=outA, b=outB, c=outC, d=outD, e=outE, f=outF, g=outG, h=outH, sel=address[0..2], out=out);
 }
 ~~~
+![](https://github.com/Selesfia/co110a/blob/master/Images/RAM64.jpg)
 
 # RAM512
 ~~~
@@ -45,6 +46,7 @@ CHIP RAM512 {
 
 }
 ~~~
+![](https://github.com/Selesfia/co110a/blob/master/Images/RAM512.jpg)
 
 # RAM4K
 ~~~
@@ -65,6 +67,7 @@ CHIP RAM4K {
    RAM512(in=in, load=loadH, address=address[3..11], out=outH);
    Mux8Way16(a=outA, b=outB, c=outC, d=outD, e=outE, f=outF, g=outG, h=outH, sel=address[0..2], out=out);
 ~~~
+![](https://github.com/Selesfia/co110a/blob/master/Images/RAM4K.jpg)
 
 # RAM16K
 ~~~
@@ -107,4 +110,4 @@ CHIP PC {
 ~~~
 ![](https://github.com/Selesfia/co110a/blob/master/Images/PC.png)
 
-Image Reference: https://nand2tetris-hdl.github.io/#ram64
+Image Reference: https://nand2tetris-hdl.github.io/
