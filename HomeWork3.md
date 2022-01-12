@@ -1,7 +1,7 @@
-Image Source: <p> https://www.ahirlabs.com/2017/06/09/adder-and-subtractor/
-              <p> https://www.electroniclinic.com/adder-half-adder-and-full-adder-in-digital-electronics/
-              <p> https://www.researchgate.net/figure/16-Bit-Ripple-Carry-adder_fig5_268632532
-              <p> https://tomorrow0w0.gitbooks.io/nand2tetris-homework/content/chapter2/Inc16.html
+Image Reference: <p> https://www.ahirlabs.com/2017/06/09/adder-and-subtractor/
+                 <p> https://www.electroniclinic.com/adder-half-adder-and-full-adder-in-digital-electronics/
+                 <p> https://www.researchgate.net/figure/16-Bit-Ripple-Carry-adder_fig5_268632532
+                 <p> https://tomorrow0w0.gitbooks.io/nand2tetris-homework/content/chapter2/Inc16.html
 
 # HalfAdder
 ~~~
