@@ -75,3 +75,4 @@ D;JGT	//JUMP		    (WHY CANT THIS BE M;JGT?)
 
 Reference Code: <p> https://github.com/NubletZ/co109a/blob/master/HW/9/Fill.asm
                 <p> https://people.duke.edu/~nts9/asmtoml/Mult.asm
+                <p> https://www.youtube.com/watch?v=q0JfmAZCDVs&t=576s
